@@ -1,0 +1,2 @@
+# slack_summary_chrome_extension
+スラックの投稿内容をサマリーでブログ形式でまとめる
